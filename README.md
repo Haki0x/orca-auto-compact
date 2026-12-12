@@ -4,6 +4,17 @@
 
 <h1 align="center">Auto Compact for Orca</h1>
 
+<p align="center">
+  <a href="https://huggingface.co/devopsfortunato"><img src="https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=white" alt="Hugging Face models"></a>
+  <a href="https://ko-fi.com/devopsfortunato"><img src="https://img.shields.io/badge/Ko--fi-Support%20my%20work-FF5E5B?style=for-the-badge&amp;logo=ko-fi&amp;logoColor=white" alt="Support my work on Ko-fi"></a>
+  <a href="https://x.com/devopsfortunato"><img src="https://img.shields.io/badge/X-%40devopsfortunato-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Follow @devopsfortunato on X"></a>
+</p>
+
+<p align="center">
+  <a href="https://alfonsofortunato.com/"><img src="https://img.shields.io/badge/Website-alfonsofortunato.com-111111?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website of Alfonso Fortunato"></a>
+  <a href="mailto:fortunato.alfonso@proton.me"><img src="https://img.shields.io/badge/Email-fortunato.alfonso%40proton.me-6D4AFF?style=for-the-badge&amp;logo=protonmail&amp;logoColor=white" alt="Email Alfonso Fortunato"></a>
+</p>
+
 Intelligently compacts idle CLI agent terminal sessions in [Orca](https://orca.stably.ai) using **exact live last-turn context usage**, **adaptive prefix-relative limits** (default **Auto**: observed static prefix + **135,000** working headroom clamped to `150k–240k`, falling back to **200,000** tokens or **150,000** once prompt-cache TTL expires), **structured preservation focus prompts** on verified focus-capable harnesses, **phase-aware timing**, model pricing-cliff protection, optional local Claude Code `>250 KB` `Read` guardrails, and native mid-run launch configuration for **Claude Code** (`CLAUDE_CODE_AUTO_COMPACT_WINDOW`) and **Codex** (`-c model_auto_compact_token_limit=...`).
 
 Unlike cumulative session token counters (which can climb into millions over long chats even when the active window is small), Auto Compact reads the latest assistant turn directly from each harness's local or Windows WSL transcript so compactions fire only when the actual context window reaches your effective limit.
